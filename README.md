@@ -9,8 +9,8 @@
 
 <br/>
 
-<a href="https://jonaikell-solano-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-0284C7?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="mailto:jonaikele27@gmail.com">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="40" alt="Google"/>
 </a>
 <a href="mailto:jonaikele27@gmail.com">
   <img src="https://img.shields.io/badge/CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
