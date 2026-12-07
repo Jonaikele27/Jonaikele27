@@ -10,11 +10,9 @@
 <br/>
 
 <a href="mailto:jonaikele27@gmail.com">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="40" alt="Google"/>
+  <img src="https://img.icons8.com/color/48/gmail-new.png" width="40" alt="Gmail"/>
 </a>
-<a href="mailto:jonaikele27@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+
 <a href="https://github.com/jonaikele27">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
