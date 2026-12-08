@@ -12,7 +12,7 @@
   <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
 </a>
 <a href="https://jonaikell-solano-portfolio.vercel.app">
-  <img src="" height="526" alt="LogoJona" src="https://github.com/user-attachments/assets/93611360-74ff-4a4e-97aa-b39dc7cdee56" />
+  <img src="assets/LogoJona.png" height="526" alt="LogoJona" src="https://github.com/user-attachments/assets/93611360-74ff-4a4e-97aa-b39dc7cdee56" />
 " width="40" alt="Portfolio"/>
 </a>
 <br/>
