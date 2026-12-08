@@ -1,30 +1,22 @@
-
 <div align="center">
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e40af,100:38bdf8&height=230&section=header&text=Jonaikell%20Solano&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18&animation=fadeIn"/>
-
+  
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Full+Stack+Software+Developer;Frontend+Development+%26+UX%2FUI;Odoo+ERP+%26+Business+Solutions;Building+Technology+with+Purpose;Always+Learning.+Always+Building." alt="Typing SVG" />
 </a>
-
 <br/>
-
 <a href="mailto:jonaikele27@gmail.com">
   <img src="https://img.icons8.com/color/48/gmail-new.png" width="40" alt="Gmail"/>
 </a>
-
 <a href="https://github.com/jonaikele27">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=jonaikele27&label=PROFILE+VIEWS&color=0284c7&style=flat-square"/>
-
+<a href="https://jonaikell-solano-portfolio.vercel.app">
+  <img src="" height="526" alt="LogoJona" src="https://github.com/user-attachments/assets/93611360-74ff-4a4e-97aa-b39dc7cdee56" />
+" width="40" alt="Portfolio"/>
+</a>
+<br/>
 </div>
-
----
-
 ## 01 — About Me
 
 > Building software that solves real problems, improves experiences, and creates meaningful impact.
