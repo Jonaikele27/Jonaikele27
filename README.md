@@ -16,7 +16,8 @@
 </a>
 <br/>
 </div>
-## 01 — About Me
+
+## About Me
 
 > Building software that solves real problems, improves experiences, and creates meaningful impact.
 
@@ -59,7 +60,7 @@ const developer = {
 
 ---
 
-## 02 — Technology Stack
+## Technology Stack
 
 <div align="center">
 
@@ -115,7 +116,7 @@ const developer = {
 
 ---
 
-## 03 — Professional Experience
+##  Professional Experience
 
 ### 🏢 SolvoSoft — Software Developer Intern
 
@@ -209,7 +210,7 @@ Focused on programming, databases, software engineering and problem-solving.
 
 ---
 
-## 05 — Engineering Principles
+## Engineering Principles
 
 <div align="center">
 
@@ -226,33 +227,17 @@ Focused on programming, databases, software engineering and problem-solving.
 
 ---
 
-## 06 — GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jonaikele27&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jonaikele27&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8"/>
-
-<br/><br/>
+<br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=jonaikele27&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
 
 </div>
 
----
-
-## 07 — Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jonaikele27&bg_color=0d1117&color=38bdf8&line=2563eb&point=ffffff&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## 08 — Currently Exploring
+## Currently Exploring
 
 - Advanced software architecture and design patterns.
 - Scalable Full Stack applications.
@@ -261,9 +246,8 @@ Focused on programming, databases, software engineering and problem-solving.
 - Software testing and quality assurance.
 - Cloud infrastructure and deployment.
 
----
 
-## 09 — Let's Connect
+## Let's Connect
 
 <div align="center">
 
